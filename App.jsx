@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import Battery3D, { IntroBackdrop3D } from './components/Battery3D'
+import Battery3D, { IntroBackdrop3D } from './components/Battery3D.jsx'
 
 const VOLTS = [3.0, 3.6, 3.7, 3.8, 3.95, 4.2]
 const volts = (soc) => {
